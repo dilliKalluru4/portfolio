@@ -431,11 +431,24 @@
     }
 
     .exp-ul strong { color: var(--ink); font-weight: 600; }
+.more-points {
+  display: none;
+}
 
-    .more-points { display: none; }
-    .more-points.show { display: flex; flex-direction: column; }
-    li.more-points { display: none; }
-    li.more-points.show { display: flex; }
+.more-points.show {
+  display: flex;
+  flex-direction: column;
+}
+
+li.more-points {
+  display: none;
+}
+
+li.more-points.show {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
 
     .read-more-btn {
       margin-top: 12px;
